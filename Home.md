@@ -1,5 +1,5 @@
 # Welcome to the rcsjta wiki!
-* [How to use the RCS API in main use cases] (https://github.com/android-rcs/rcsjta/blob/wiki/CodeSamples.md) ?
+* [How to use the RCS API in main usecases] (https://github.com/android-rcs/rcsjta/blob/wiki/CodeSamples.md)
 * [Developer environment] (https://github.com/android-rcs/rcsjta/blob/wiki/DevEnv.md)
 * [Test harness or CTS tests for API signature](https://github.com/android-rcs/rcsjta/blob/wiki/TestHarness.md)
 * [Test the RCS stack with servers](https://github.com/android-rcs/rcsjta/blob/wiki/TestStack.md)
