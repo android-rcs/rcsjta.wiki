@@ -8,4 +8,3 @@
 * [CTS tests for API signature](https://github.com/android-rcs/rcsjta/blob/wiki/TestHarness.md)
 * [How to extend the stack with new services](https://github.com/android-rcs/rcsjta/blob/wiki/Extensions.md)
 * [Security model "How to"](https://github.com/android-rcs/rcsjta/blob/wiki/SecurityModel.md) 
-* [Certificates](https://github.com/android-rcs/rcsjta/blob/wiki/Certificates.md)
