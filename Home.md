@@ -10,3 +10,4 @@
 * [Security model "How to"](https://github.com/android-rcs/rcsjta/blob/wiki/SecurityModel.md) 
 * [Certificates](https://github.com/android-rcs/rcsjta/wiki/Certificates) 
 * [Provisioning templates](https://github.com/android-rcs/rcsjta/wiki/Provisioning-templates)
+* [Android Studio](https://github.com/android-rcs/rcsjta/wiki/Android-studio)
