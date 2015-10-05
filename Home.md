@@ -1,5 +1,4 @@
 # Welcome to the rcsjta wiki!
-* [RCSJTA roadmap](https://github.com/android-rcs/rcsjta/blob/wiki/Roadmap.md)
 * [Developer environment] (https://github.com/android-rcs/rcsjta/blob/wiki/DevEnv.md)
 * [List of GIT branches] (https://github.com/android-rcs/rcsjta/blob/wiki/Branches.md)
 * [Test the RCS stack with servers](https://github.com/android-rcs/rcsjta/blob/wiki/TestStack.md)
