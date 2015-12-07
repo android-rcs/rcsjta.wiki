@@ -3,6 +3,7 @@
 * [List of GIT branches] (https://github.com/android-rcs/rcsjta/blob/wiki/Branches.md)
 * [Test the RCS stack with servers](https://github.com/android-rcs/rcsjta/blob/wiki/TestStack.md)
 * [Provisioning of the RCS stack](https://github.com/android-rcs/rcsjta/blob/wiki/Provisioning.md)
+* [RCS API overview] (https://github.com/android-rcs/rcsjta/blob/wiki/CodeSamples.md)
 * [How to use the RCS API (samples of code)] (https://github.com/android-rcs/rcsjta/blob/wiki/CodeSamples.md)
 * [CTS tests for API signature](https://github.com/android-rcs/rcsjta/blob/wiki/TestHarness.md)
 * [How to extend the stack with new services](https://github.com/android-rcs/rcsjta/blob/wiki/Extensions.md)
